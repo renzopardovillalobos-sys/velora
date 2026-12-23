@@ -1,0 +1,27 @@
+NOVA - DEMO DE TIENDA DE ROPA
+
+INICIO RAPIDO
+1. Descomprime el ZIP.
+2. Abre la carpeta tienda-moda en Visual Studio Code.
+3. Abre index.html en el navegador (doble clic), o usa la extension Live Server.
+4. Alternativa en terminal desde esa carpeta: python -m http.server 8000
+   Luego abre http://localhost:8000 en tu navegador.
+
+PERSONALIZACION
+- index.html: nombre, secciones, textos, contactos.
+- styles.css: colores, tipografia y espacio.
+- app.js: productos, precios en soles y enlace a WhatsApp.
+- IMPORTANTE: reemplaza WHATSAPP = '51999999999' por tu numero real con 51 al inicio.
+- assets/campana.png: imagen editorial generada con Microsoft Copilot.
+- Las fotos del catalogo se cargan externamente como referencias y requieren conexion.
+  Cambialas por fotos reales de tus productos antes de publicar.
+
+LIMITACIONES
+Sitio estatico de demostracion: no procesa pagos, no gestiona inventario real,
+no verifica disponibilidad, no recibe pedidos en una base de datos.
+El carrito permanece en el navegador del visitante; al pedir abre WhatsApp
+con un mensaje. Precios y articulos son inventados solo como ejemplo.
+Antes de usarlo comercialmente: reemplaza datos ficticios, confirma derechos
+sobre las fotos, anade politicas reales y prueba en moviles.
+
+Visual in this file was generated with Microsoft Copilot.

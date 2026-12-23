@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="VELORA: moda contemporánea para cada día. Descubre nuestra colección." />
+  <title>VELORA | Moda y Estilo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="notice">NUEVA COLECCIÓN · Moda con personalidad</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="VELORA, ir al inicio">VELORA<span>.</span></a>
+    <nav aria-label="Navegación principal"><a href="#coleccion">Colección</a><a href="#historia">Nosotros</a><a href="#contacto">Contacto</a></nav>
+    <button id="cartOpen" class="cart-trigger" type="button">Mi bolsa <span id="count">0</span></button>
+  </header>
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-picture" role="img" aria-label="Campaña editorial de moda VELORA"></div>
+      <div class="hero-copy"><span class="eyebrow">ESTILO QUE PERDURA</span><h1>Tu mejor versión<br><em>empieza aquí.</em></h1><p>Prendas versátiles, detalles cuidados y un estilo auténtico para todos tus días.</p><a class="btn btn-light" href="#coleccion">Explorar colección <span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="perks" aria-label="Nuestros valores"><span>✦ Estilo atemporal</span><span>✦ Atención personalizada</span><span>✦ Hecho para tu día a día</span></section>
+    <section class="shop section" id="coleccion">
+      <div class="section-top"><div><span class="eyebrow dark">LA SELECCIÓN VELORA</span><h2>Diseñado para destacar.</h2></div><p>Actualiza tu armario con nuestros favoritos.</p></div>
+      <div class="filters" aria-label="Filtrar productos"><button class="filter active" data-filter="Todos" aria-pressed="true">Todos</button><button class="filter" data-filter="Mujer" aria-pressed="false">Mujer</button><button class="filter" data-filter="Hombre" aria-pressed="false">Hombre</button><button class="filter" data-filter="Unisex" aria-pressed="false">Unisex</button></div>
+      <div class="products" id="products"></div>
+    </section>
+    <section class="story section" id="historia"><div class="story-art"><span>VELORA / EVERYDAY EDITION</span></div><div class="story-text"><span class="eyebrow dark">NUESTRA FILOSOFÍA</span><h2>Menos ruido.<br>Más estilo.</h2><p>Creemos en la ropa que acompaña tu ritmo. Nuestra propuesta combina versatilidad, diseño contemporáneo y piezas fáciles de combinar.</p><a href="#coleccion" class="text-link">Conoce la colección ↗</a></div></section>
+    <section class="cta" id="contacto"><span class="eyebrow">HABLEMOS DE ESTILO</span><h2>¿Necesitas ayuda para elegir?</h2><p>Escríbenos y te ayudaremos con tallas, disponibilidad y pedidos.</p><a id="contactLink" class="btn btn-dark" href="#">Hablar por WhatsApp ↗</a></section>
+  </main>
+  <footer><a class="brand" href="#inicio">VELORA<span>.</span></a><p>Moda contemporánea · Perú</p><small>© <span id="year"></span> VELORA. Todos los derechos reservados.</small></footer>
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="cart" id="cart" role="dialog" aria-modal="true" aria-label="Bolsa de compras" aria-hidden="true" inert>
+    <div class="cart-top"><h2>Tu bolsa</h2><button type="button" id="cartClose" aria-label="Cerrar bolsa">✕</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">S/ 0.00</strong></div><p class="micro">Precios referenciales. Disponibilidad, envío y pago se confirman por WhatsApp.</p><button id="checkout" class="btn btn-dark full" type="button">Solicitar pedido por WhatsApp ↗</button></div>
+  </aside>
+  <div role="status" aria-live="polite" class="toast" id="toast"></div>
+</body>
+</html>
